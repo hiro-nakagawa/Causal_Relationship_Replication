@@ -1,7 +1,8 @@
 # Identifying the Causal Relationship between Exchange Rates and Prices  
 ### Replication Package  
 **Author:** Hironobu Nakagawa  
-
+**Published in** Journal of International Money and Finance 171 (2027) 103709.
+DOI: https://doi.org/10.1016/j.jimonfin.2026.103709 
 ---
 
 ## Overview
@@ -62,9 +63,6 @@ Produces numerical results for:
 - Table 5  
 - Table 6  
 
-### **3. Pre-zeroed_Matrix.ipynb**
-Produces numerical results for:
-- Table 7  
 
 ---
 
@@ -112,9 +110,10 @@ Hyvärinen, A., Zhang, K., Shimizu, S., & Hoyer, P. O. (2010).
 *Estimation of a structural vector autoregression model using non‑Gaussianity.*  
 Journal of Machine Learning Research, 11, 1709–1731.
 
----
+Nakagawa, H. (2027).
+*Identifying the causal relationship between exchange rates and prices*  
+Journal of Journal of International Money and Finance 171 (2027) 103709.
 
-## Contact
 
-For questions or comments, please contact:  
-**Hironobu Nakagawa**
+
+
